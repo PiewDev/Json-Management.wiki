@@ -1,4 +1,4 @@
-# How to deserialize an object: 
+# How to deserialize a file: 
 
 You can deserialize a .Json file with the .Deserialize (). Or if the object's constructor is empty can use JsonManager.Deserialize<>()
 
