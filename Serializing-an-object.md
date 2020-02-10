@@ -1,4 +1,4 @@
-## How to serialize a object: 
+## How to serialize an object: 
 
 You can serialize any object calling .Serialize() after him. This .Json file will be saved in the project directory (Directory.GetCurrentDirectory). The name of .Json file will be class name of object.  
 
@@ -17,12 +17,12 @@ This method works with all objects, collections include.
 
 ### Saving in other path 
 
-Changing the property DefaulthPath you can change the directory where to save .Json file
+Changing the DefaulthPath property you can change the directory where to save .Json file
 
 ```
 JsonManager.DefaultPath = "C:\\";
 ```
-Now .Json files be will saved in disk C every time you call object.Serialize(). This Path also affect Deserialize method.
+Now .Json files be will saved in C disk every time you call object.Serialize(). This Path also affect Deserialize method.
 
 If you want save a single .Json file in other path, can use .SerializeIn function
 
