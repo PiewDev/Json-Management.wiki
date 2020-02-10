@@ -1,4 +1,4 @@
-## How to serialize an object: 
+# How to serialize an object: 
 
 You can serialize any object calling .Serialize() after him. This .Json file will be saved in the project directory (Directory.GetCurrentDirectory). The name of .Json file will be class name of object.  
 
@@ -15,7 +15,7 @@ dog.Serialize();
 
 This method works with all objects, collections include.
 
-### Saving in other path 
+## Saving in other path 
 
 Changing the DefaulthPath property you can change the directory where to save .Json file
 
@@ -38,13 +38,13 @@ cat.SerializeIn("D:\\");
 ```
 Now Cat.json be saved in disk D, but others objects be serialized in DefaultPath.
 
-### Changing the name of file
+## Changing the name of file
 
 For default the name of .Json file is class name of object. This can be change using the overload of .Serialize and .SerializeIn
 
-```
-//Using Serialize
+### Using Serialize
 
+```
 var dog = new Dog()
 {
       Name = "Rocky",
@@ -52,9 +52,10 @@ var dog = new Dog()
 };
 
 dog.Serialize("Dog1");
+```
+### Using SerializeIn
 
-//Using SerializeIn
-
+```
 var cat= new Cat()
 {
       Name = "Snowball",
